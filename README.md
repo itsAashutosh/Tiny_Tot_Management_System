@@ -1,6 +1,6 @@
-Tiny Tot Management System
-Contribution
--Aashutosh Pandey
--Ashish Shah
--Ayush Raj
+Tiny Tot Management System<br>
+Contribution<br>
+-Aashutosh Pandey<br>
+-Ashish Shah<br>
+-Ayush Raj<br>
 -Divyanshu Chauhan
